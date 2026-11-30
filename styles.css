@@ -843,15 +843,13 @@ h2 em {
 
 /* PROJECT PRESENTATION */
 .portfolio-project {
-  padding: 90px 7vw 110px;
-  background: #252321;
-  color: #F3EFE6;
+  padding-top: 90px;
+  padding-bottom: 110px;
 }
 
 .portfolio-project + .portfolio-project {
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 1px solid rgba(14, 13, 11, 0.14);
 }
-
 
 .portfolio-project-header {
   display: flex;
@@ -872,12 +870,11 @@ h2 em {
   line-height: 1;
   letter-spacing: -0.035em;
   margin: 18px 0;
-   color: #F3EFe6;
 }
 
 .portfolio-project-description {
   max-width: 500px;
-  color: #C2BBAF;
+  color: var(--muted, #C2BBAF);
   font-size: 1rem;
   line-height: 1.8;
 }
@@ -891,13 +888,13 @@ h2 em {
 }
 
 .work-tags span {
-  border: 1px solid rgba(225, 225, 225, 0.25);
+  border: 1px solid rgba(14, 13, 11, 0.2);
   border-radius: 30px;
   padding: 9px 14px;
   font-family: "Geist Mono", monospace;
   font-size: 0.65rem;
   letter-spacing: 0.04em;
-  color: #D8D1C5;
+  color: var(--muted, #D8D1C5);
 }
 
 /* BROWSER PREVIEW */
