@@ -1072,14 +1072,10 @@ h2 em {
 }
 
 /* MOBILE */
-
+@media (max-width: 768px) {
   .work-introduction {
     padding-top: 85px;
     padding-bottom: 75px;
-  }
-
-  .portfolio-project {
-    padding: 70px 7%;
   }
 
   .portfolio-project-header {
