@@ -1,1 +1,760 @@
 
+/* =========================================
+   NIRNOTE — MAIN STYLESHEET
+   ========================================= */
+
+/* 1. BRAND VARIABLES */
+
+:root {
+  --bone: #E6E0D3;
+  --paper: #F3EFE6;
+  --ink: #0E0D0B;
+  --muted: #6F695D;
+  --accent: #6D7FC0;
+
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "Geist", Arial, sans-serif;
+  --mono: "Geist Mono", monospace;
+
+  --page-padding: clamp(24px, 7vw, 110px);
+}
+
+
+/* 2. RESET AND GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+
+/* 3. REUSABLE ELEMENTS */
+
+.section-padding {
+  padding: 110px var(--page-padding);
+}
+
+.eyebrow,
+.section-label,
+.hero-bottom,
+.footer-bottom,
+.services-preview-note {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  line-height: 1.6;
+}
+
+.eyebrow {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+h1,
+h2,
+h3,
+p {
+  font-weight: 300;
+}
+
+h1,
+h2 {
+  font-family: var(--serif);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+h1 em,
+h2 em {
+  font-weight: 400;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 12px;
+  letter-spacing: 0.025em;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.primary-button:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+}
+
+.primary-button span {
+  font-size: 16px;
+}
+
+.text-link {
+  font-size: 12px;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 5px;
+}
+
+.text-link span {
+  margin-left: 8px;
+}
+
+
+/* 4. NAVIGATION */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(243, 239, 230, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(14, 13, 11, 0.08);
+}
+
+.navbar {
+  height: 82px;
+  padding: 0 var(--page-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.08em;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-links a,
+.nav-contact {
+  font-size: 11px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a {
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a:hover,
+.nav-contact:hover {
+  color: var(--accent);
+}
+
+.nav-contact span {
+  margin-left: 8px;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+/* 5. HERO */
+
+.hero {
+  min-height: 850px;
+  min-height: min(900px, 100svh);
+  padding: 180px var(--page-padding) 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 80% 30%,
+      rgba(109, 127, 192, 0.09),
+      transparent 40%
+    ),
+    var(--bone);
+}
+
+.hero-content {
+  max-width: 950px;
+  margin: auto 0;
+  padding: 70px 0;
+  animation: fade-up 1s ease both;
+}
+
+.hero h1 {
+  font-size: clamp(76px, 11.5vw, 165px);
+  max-width: 1100px;
+  margin-bottom: 36px;
+}
+
+.hero h1 em {
+  color: var(--accent);
+}
+
+.hero-description {
+  max-width: 380px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+}
+
+
+/* 6. INTRODUCTION */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 2.3fr;
+  gap: 50px;
+  background: var(--paper);
+}
+
+.section-label {
+  color: var(--muted);
+}
+
+.intro-content {
+  max-width: 850px;
+}
+
+.intro h2 {
+  font-size: clamp(48px, 7vw, 94px);
+  margin-bottom: 40px;
+}
+
+.intro h2 em {
+  color: var(--accent);
+}
+
+.intro-content p {
+  max-width: 490px;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+
+/* 7. FEATURED PROJECT */
+
+.featured {
+  background: var(--bone);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: clamp(50px, 7vw, 85px);
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 15px;
+}
+
+.project-preview {
+  display: block;
+  overflow: hidden;
+}
+
+.project-image {
+  height: 600px;
+  position: relative;
+  overflow: hidden;
+  background: #d5cec1;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.project-preview:hover .project-image img {
+  transform: scale(1.035);
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 13, 11, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-preview:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-overlay span {
+  color: white;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+
+.project-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding-top: 22px;
+}
+
+.project-caption h3 {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  margin-bottom: 5px;
+}
+
+.project-caption p,
+.project-caption > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+
+/* 8. PHILOSOPHY */
+
+.philosophy {
+  display: grid;
+  grid-template-columns: 1fr 2.3fr;
+  gap: 50px;
+  background: var(--paper);
+}
+
+.philosophy-content {
+  max-width: 850px;
+}
+
+.philosophy h2 {
+  font-size: clamp(65px, 9vw, 120px);
+  margin-bottom: 45px;
+}
+
+.philosophy h2 em {
+  color: var(--accent);
+}
+
+.philosophy-content > p:last-child {
+  max-width: 440px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+
+/* 9. REASONS */
+
+.reasons {
+  background: var(--bone);
+}
+
+.reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.reason-card {
+  border-top: 1px solid rgba(14, 13, 11, 0.25);
+  padding-top: 25px;
+}
+
+.reason-number {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.reason-card h3 {
+  font-family: var(--serif);
+  font-size: 34px;
+  margin: 55px 0 15px;
+}
+
+.reason-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 320px;
+}
+
+
+/* 10. SERVICES PREVIEW */
+
+.services-preview {
+  min-height: 630px;
+  background: var(--ink);
+  color: var(--paper);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.services-preview-content {
+  max-width: 850px;
+}
+
+.services-preview .eyebrow {
+  color: #aaa49a;
+}
+
+.services-preview h2 {
+  font-size: clamp(65px, 9vw, 115px);
+  margin-bottom: 35px;
+}
+
+.services-preview-content > p {
+  max-width: 380px;
+  color: #aaa49a;
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.services-preview .primary-button {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.services-preview .primary-button:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.services-preview-note {
+  display: flex;
+  justify-content: space-between;
+  color: #aaa49a;
+}
+
+
+/* 11. FINAL CALL TO ACTION */
+
+.final-cta {
+  text-align: center;
+  background: var(--paper);
+}
+
+.final-cta h2 {
+  font-size: clamp(75px, 11vw, 145px);
+  margin: 25px 0 45px;
+}
+
+.final-cta h2 em {
+  color: var(--accent);
+}
+
+
+/* 12. FOOTER */
+
+.site-footer {
+  background: var(--bone);
+  padding: 55px var(--page-padding) 25px;
+  border-top: 1px solid rgba(14, 13, 11, 0.12);
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 65px;
+}
+
+.footer-logo {
+  font-size: 28px;
+}
+
+.footer-top p,
+.footer-top > a:last-child {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.footer-top > a:last-child {
+  border-bottom: 1px solid var(--muted);
+  padding-bottom: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(14, 13, 11, 0.15);
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+}
+
+.footer-bottom div {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-bottom a:hover {
+  color: var(--accent);
+}
+
+
+/* 13. ANIMATIONS */
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* 14. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+  .section-padding {
+    padding-top: 85px;
+    padding-bottom: 85px;
+  }
+
+  .intro,
+  .philosophy {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .project-image {
+    height: 450px;
+  }
+
+  .reason-grid {
+    gap: 22px;
+  }
+
+  .reason-card h3 {
+    font-size: 28px;
+  }
+
+  .footer-top {
+    flex-wrap: wrap;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  :root {
+    --page-padding: 24px;
+  }
+
+  .navbar {
+    height: 70px;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 0 10px 10px;
+  }
+
+  .menu-toggle span {
+    width: 23px;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 30px 24px;
+    background: var(--paper);
+    border-bottom: 1px solid rgba(14, 13, 11, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 750px;
+    padding-top: 140px;
+  }
+
+  .hero h1 {
+    font-size: clamp(65px, 15vw, 100px);
+  }
+
+  .hero-bottom {
+    gap: 20px;
+    font-size: 8px;
+  }
+
+  .hero-bottom span:last-child {
+    text-align: right;
+  }
+
+  .section-padding {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .intro h2 {
+    font-size: 58px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .project-image {
+    height: 340px;
+  }
+
+  .philosophy h2 {
+    font-size: 72px;
+  }
+
+  .reason-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .reason-card h3 {
+    margin-top: 30px;
+  }
+
+  .services-preview {
+    min-height: 580px;
+  }
+
+  .services-preview h2 {
+    font-size: 70px;
+  }
+
+  .final-cta h2 {
+    font-size: 76px;
+  }
+
+  .footer-top {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-bottom: 40px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-bottom div {
+    flex-wrap: wrap;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
+
