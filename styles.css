@@ -1140,3 +1140,654 @@ h2 em {
     font-size: 0.45rem;
   }
 }
+
+/* =========================================
+   NIRNOTE — SERVICES PAGE
+========================================= */
+
+/* HERO */
+
+.services-hero {
+  min-height: 68vh;
+  display: flex;
+  align-items: center;
+  padding: 150px 9% 100px;
+  background: var(--paper, #F3EFE6);
+}
+
+.services-hero-content {
+  max-width: 850px;
+}
+
+.services-hero h1 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3.5rem, 8vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  margin: 25px 0;
+}
+
+.services-hero-content > p:not(.eyebrow) {
+  max-width: 490px;
+  color: var(--muted, #6F695D);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+/* INTRODUCTION */
+
+.services-intro {
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+.services-intro-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.services-intro h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.services-intro-content > p:last-child {
+  max-width: 570px;
+  margin: 0 auto;
+  color: var(--muted, #6F695D);
+  line-height: 1.9;
+}
+
+/* ESSENTIAL PACKAGE */
+
+.essential-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background: #EAE6DE;
+}
+
+.essential-heading {
+  max-width: 800px;
+  margin-bottom: 45px;
+}
+
+.essential-heading h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1;
+  margin: 22px 0;
+}
+
+.essential-heading > p:last-child {
+  color: var(--muted, #6F695D);
+  line-height: 1.8;
+}
+
+.essential-card {
+  background: var(--paper, #F3EFE6);
+  border: 1px solid rgba(14, 13, 11, 0.12);
+  padding: 50px;
+}
+
+.essential-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  padding-bottom: 35px;
+  border-bottom: 1px solid rgba(14, 13, 11, 0.15);
+}
+
+.essential-card-top h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-weight: 400;
+  margin-top: 15px;
+}
+
+.essential-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.essential-price strong {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+}
+
+.essential-price span {
+  font-size: 0.7rem;
+  color: var(--muted, #6F695D);
+}
+
+.essential-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  padding-top: 35px;
+}
+
+.essential-description {
+  max-width: 420px;
+  color: var(--muted, #6F695D);
+  line-height: 1.9;
+}
+
+.essential-description strong {
+  color: var(--ink, #0E0D0B);
+}
+
+.included-list h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.included-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.included-list li {
+  position: relative;
+  padding: 11px 0 11px 23px;
+  border-bottom: 1px solid rgba(14, 13, 11, 0.1);
+  font-size: 0.9rem;
+  color: var(--muted, #6F695D);
+}
+
+.included-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--ink, #0E0D0B);
+}
+
+/* PRICING BUILDER */
+
+.pricing-builder {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.pricing-builder-heading {
+  max-width: 700px;
+  margin-bottom: 45px;
+}
+
+.pricing-builder-heading h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1;
+  margin: 22px 0;
+}
+
+.pricing-builder-heading > p:last-child {
+  color: var(--muted, #6F695D);
+  line-height: 1.8;
+}
+
+.pricing-calculator {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 45px;
+  background: #EAE6DE;
+  border: 1px solid rgba(14, 13, 11, 0.15);
+}
+
+.calculator-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(14, 13, 11, 0.15);
+}
+
+.calculator-header h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.calculator-tag {
+  padding: 8px 12px;
+  border: 1px solid rgba(14, 13, 11, 0.2);
+  border-radius: 30px;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+
+.calculator-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(14, 13, 11, 0.12);
+}
+
+.calculator-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calculator-item-info strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.calculator-item-info span {
+  color: var(--muted, #6F695D);
+  font-size: 0.78rem;
+}
+
+.calculator-fixed-price {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+}
+
+.page-counter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.counter-button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(14, 13, 11, 0.3);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink, #0E0D0B);
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.counter-button:hover:not(:disabled) {
+  background: var(--ink, #0E0D0B);
+  color: var(--paper, #F3EFE6);
+}
+
+.counter-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.page-counter output {
+  min-width: 20px;
+  text-align: center;
+  font-family: "Geist Mono", monospace;
+  font-size: 1rem;
+}
+
+.calculator-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 0;
+}
+
+.calculator-breakdown > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 0.82rem;
+}
+
+.calculator-breakdown span {
+  color: var(--muted, #6F695D);
+}
+
+.calculator-breakdown strong {
+  font-weight: 500;
+}
+
+.calculator-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 0;
+  border-top: 1px solid rgba(14, 13, 11, 0.2);
+}
+
+.calculator-total > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calculator-total span {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.calculator-total small {
+  color: var(--muted, #6F695D);
+  font-size: 0.7rem;
+}
+
+.calculator-total > strong {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 3rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.calculator-note {
+  padding: 20px;
+  background: rgba(243, 239, 230, 0.65);
+  margin-bottom: 25px;
+}
+
+.calculator-note p {
+  color: var(--muted, #6F695D);
+  font-size: 0.72rem;
+  line-height: 1.8;
+}
+
+.calculator-note p + p {
+  margin-top: 8px;
+}
+
+.calculator-inquiry {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+}
+
+/* ADDITIONAL PAGE OPTIONS */
+
+.additional-pages-section {
+  padding-top: 100px;
+  padding-bottom: 110px;
+  background: #EAE6DE;
+}
+
+.additional-pages-content {
+  max-width: 700px;
+  margin-bottom: 50px;
+}
+
+.additional-pages-content h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: 1;
+  margin: 22px 0;
+}
+
+.additional-pages-content > p:last-child {
+  color: var(--muted, #6F695D);
+  line-height: 1.8;
+}
+
+.additional-pages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.additional-page-card {
+  padding: 28px 22px;
+  min-height: 230px;
+  border: 1px solid rgba(14, 13, 11, 0.16);
+  background: var(--paper, #F3EFE6);
+}
+
+.additional-page-card > span {
+  font-family: "Geist Mono", monospace;
+  font-size: 0.65rem;
+  color: var(--muted, #6F695D);
+}
+
+.additional-page-card h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  margin: 35px 0 12px;
+}
+
+.additional-page-card p {
+  color: var(--muted, #6F695D);
+  font-size: 0.78rem;
+  line-height: 1.8;
+}
+
+/* PROCESS */
+
+.services-process {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.services-process-heading {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.services-process-heading h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 22px;
+}
+
+.process-list {
+  max-width: 900px;
+  margin-left: auto;
+}
+
+.process-item {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 25px;
+  padding: 30px 0;
+  border-top: 1px solid rgba(14, 13, 11, 0.16);
+}
+
+.process-item > span {
+  font-family: "Geist Mono", monospace;
+  font-size: 0.7rem;
+  color: var(--muted, #6F695D);
+}
+
+.process-item h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.process-item p {
+  max-width: 530px;
+  color: var(--muted, #6F695D);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+/* SCOPE NOTES */
+
+.services-notes {
+  padding-top: 85px;
+  padding-bottom: 85px;
+  background: #EAE6DE;
+}
+
+.services-notes-content {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.services-notes h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+  margin: 22px 0;
+}
+
+.services-notes-content > p:last-child {
+  color: var(--muted, #6F695D);
+  line-height: 1.9;
+}
+
+/* FINAL CTA */
+
+.services-cta {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  text-align: center;
+}
+
+.services-cta h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 25px 0 35px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+  .additional-pages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .essential-card-body {
+    gap: 35px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .services-hero {
+    min-height: 58vh;
+    padding: 130px 7% 80px;
+  }
+
+  .services-intro,
+  .services-process,
+  .services-cta {
+    padding-top: 85px;
+    padding-bottom: 85px;
+  }
+
+  .essential-section,
+  .pricing-builder,
+  .additional-pages-section {
+    padding: 80px 7%;
+  }
+
+  .essential-card {
+    padding: 30px;
+  }
+
+  .essential-card-top {
+    flex-direction: column;
+  }
+
+  .essential-price {
+    align-items: flex-start;
+  }
+
+  .essential-card-body {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .pricing-calculator {
+    padding: 30px;
+  }
+
+  .additional-pages-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .services-hero {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .essential-card,
+  .pricing-calculator {
+    padding: 23px;
+  }
+
+  .calculator-header {
+    align-items: flex-start;
+  }
+
+  .calculator-header h3 {
+    font-size: 2rem;
+  }
+
+  .calculator-tag {
+    font-size: 0.5rem;
+  }
+
+  .calculator-line {
+    gap: 12px;
+  }
+
+  .calculator-item-info span {
+    max-width: 190px;
+    line-height: 1.6;
+  }
+
+  .page-counter {
+    gap: 10px;
+  }
+
+  .counter-button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .calculator-total > strong {
+    font-size: 2.4rem;
+  }
+
+  .additional-pages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .additional-page-card {
+    min-height: 180px;
+  }
+
+  .process-item {
+    grid-template-columns: 35px 1fr;
+    gap: 15px;
+  }
+
+}
