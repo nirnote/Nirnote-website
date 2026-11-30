@@ -1073,12 +1073,6 @@ h2 em {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
-  .work-hero {
-    min-height: 58vh;
-    padding: 130px 7% 80px;
-  }
-
   .work-introduction {
     padding-top: 85px;
     padding-bottom: 75px;
@@ -1141,11 +1135,6 @@ h2 em {
     padding: 85px 7%;
   }
 }
-
-@media (max-width: 420px) {
-  .browser-screen {
-    height: 420px;
-  }
 
   .browser-address {
     font-size: 0.45rem;
