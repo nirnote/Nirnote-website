@@ -971,7 +971,7 @@ h2 em {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
-  color: #D8D1C5;
+  color: #6F695D;
   font-family: "Geist Mono", monospace;
   font-size: 0.65rem;
 }
@@ -982,7 +982,7 @@ h2 em {
 
 .browser-open {
   justify-self: end;
-  color: #F3EFE6;
+  color: #0E0D0B;
   font-family: "Geist Mono", monospace;
   font-size: 0.65rem;
   text-decoration: none;
