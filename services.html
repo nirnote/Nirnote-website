@@ -1,1 +1,631 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore NIRNOTE website design services and customize your website with our interactive pricing calculator.">
+
+  <title>Services & Pricing | NIRNOTE</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">NIRNOTE</a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="work.html">Selected Work</a>
+        <a href="index.html#contact" class="nav-contact">Get in Touch</a>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="services-hero">
+
+      <div class="services-hero-content">
+
+        <p class="eyebrow">SERVICES & INVESTMENT</p>
+
+        <h1>
+          A digital presence<br>
+          with intention.
+        </h1>
+
+        <p>
+          Thoughtfully designed websites for aesthetic and
+          wellness businesses ready to establish or elevate
+          their online presence.
+        </p>
+
+        <a href="#pricing" class="primary-button">
+          Explore Website Options
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="services-intro section-padding">
+
+      <div class="services-intro-content">
+
+        <p class="section-label">THE NIRNOTE APPROACH</p>
+
+        <h2>
+          Your website should reflect the quality
+          of the work behind it.
+        </h2>
+
+        <p>
+          We combine considered visual design, purposeful
+          structure, and practical functionality to create
+          websites that help businesses communicate clearly
+          and connect with their audience.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ESSENTIAL PACKAGE -->
+
+    <section class="essential-section section-padding" id="pricing">
+
+      <div class="essential-heading">
+
+        <p class="section-label">01 / THE FOUNDATION</p>
+
+        <h2>The Essential Website</h2>
+
+        <p>
+          A complete, custom-designed one-page website
+          built around your business.
+        </p>
+
+      </div>
+
+
+      <div class="essential-card">
+
+        <div class="essential-card-top">
+
+          <div>
+            <p class="section-label">ESSENTIAL WEBSITE</p>
+            <h3>Everything you need to get online.</h3>
+          </div>
+
+          <div class="essential-price">
+            <span>Starting at</span>
+            <strong>$770</strong>
+            <span>One-time project price</span>
+          </div>
+
+        </div>
+
+
+        <div class="essential-card-body">
+
+          <div class="essential-description">
+
+            <p>
+              A focused, thoughtfully designed website
+              that introduces your business, communicates
+              your services, and gives prospective clients
+              a clear way to connect.
+            </p>
+
+            <p>
+              Your one-page website can include
+              <strong>3–5 content sections</strong>,
+              arranged into one cohesive experience.
+            </p>
+
+          </div>
+
+
+          <div class="included-list">
+
+            <h4>What's included</h4>
+
+            <ul>
+              <li>Custom website design</li>
+              <li>One-page website with 3–5 sections</li>
+              <li>Responsive desktop and mobile layout</li>
+              <li>Navigation and section links</li>
+              <li>Contact and inquiry integration</li>
+              <li>Basic on-page SEO setup</li>
+              <li>One revision round</li>
+              <li>Website deployment assistance</li>
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WEBSITE CONFIGURATOR -->
+
+    <section class="pricing-builder section-padding">
+
+      <div class="pricing-builder-heading">
+
+        <p class="section-label">02 / MAKE IT YOURS</p>
+
+        <h2>Room for more.</h2>
+
+        <p>
+          Need dedicated pages for your services, team,
+          or business story? Expand your Essential website
+          with additional pages.
+        </p>
+
+      </div>
+
+
+      <div class="pricing-calculator">
+
+        <div class="calculator-header">
+
+          <div>
+            <p class="section-label">WEBSITE CONFIGURATOR</p>
+            <h3>Build your website.</h3>
+          </div>
+
+          <span class="calculator-tag">CUSTOMIZE</span>
+
+        </div>
+
+
+        <!-- BASE PACKAGE -->
+
+        <div class="calculator-line">
+
+          <div class="calculator-item-info">
+            <strong>Essential Website</strong>
+            <span>One-page website · 3–5 sections</span>
+          </div>
+
+          <strong class="calculator-fixed-price">$770</strong>
+
+        </div>
+
+
+        <!-- ADDITIONAL PAGES -->
+
+        <div class="calculator-line additional-page-line">
+
+          <div class="calculator-item-info">
+            <strong>Additional pages</strong>
+            <span>Individually designed website pages</span>
+          </div>
+
+
+          <div class="page-counter">
+
+            <button
+              type="button"
+              class="counter-button"
+              id="removePage"
+              aria-label="Remove one additional page"
+              disabled
+            >
+              −
+            </button>
+
+            <output
+              id="pageCount"
+              aria-live="polite"
+              aria-label="Number of additional pages"
+            >0</output>
+
+            <button
+              type="button"
+              class="counter-button"
+              id="addPage"
+              aria-label="Add one additional page"
+            >
+              +
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- PRICE BREAKDOWN -->
+
+        <div class="calculator-breakdown">
+
+          <div>
+            <span>Additional page investment</span>
+            <strong id="pageCost">$0</strong>
+          </div>
+
+          <div>
+            <span>Essential website</span>
+            <strong>$770</strong>
+          </div>
+
+        </div>
+
+
+        <!-- TOTAL -->
+
+        <div class="calculator-total">
+
+          <div>
+            <span>Estimated project total</span>
+            <small id="estimateDescription">
+              Essential one-page website
+            </small>
+          </div>
+
+          <strong id="estimatedTotal" aria-live="polite">
+            $770
+          </strong>
+
+        </div>
+
+
+        <div class="calculator-note">
+
+          <p>
+            The first additional page is $225.
+            Each subsequent page is $175.
+          </p>
+
+          <p>
+            Final pricing may vary depending on page
+            complexity, content requirements, and
+            requested functionality.
+          </p>
+
+        </div>
+
+
+        <a
+          href="mailto:hello.nirnote@gmail.com?subject=Website%20Project%20Inquiry"
+          class="primary-button calculator-inquiry"
+          id="inquiryLink"
+        >
+          Inquire About Your Website
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHAT ADDITIONAL PAGES CAN INCLUDE -->
+
+    <section class="additional-pages-section section-padding">
+
+      <div class="additional-pages-content">
+
+        <p class="section-label">03 / EXPANSION OPTIONS</p>
+
+        <h2>More space for your business.</h2>
+
+        <p>
+          Additional pages give your business room to
+          communicate more information without overcrowding
+          your homepage.
+        </p>
+
+      </div>
+
+
+      <div class="additional-pages-grid">
+
+        <div class="additional-page-card">
+          <span>01</span>
+          <h3>Services</h3>
+          <p>
+            Dedicated space for treatments, offerings,
+            service descriptions, and pricing information.
+          </p>
+        </div>
+
+        <div class="additional-page-card">
+          <span>02</span>
+          <h3>About</h3>
+          <p>
+            Introduce your business, philosophy, experience,
+            and the people behind your brand.
+          </p>
+        </div>
+
+        <div class="additional-page-card">
+          <span>03</span>
+          <h3>Contact</h3>
+          <p>
+            Give visitors a dedicated place to find
+            your contact information and inquiry options.
+          </p>
+        </div>
+
+        <div class="additional-page-card">
+          <span>04</span>
+          <h3>Custom Pages</h3>
+          <p>
+            Additional pages can be planned around
+            your individual business needs.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESS -->
+
+    <section class="services-process section-padding">
+
+      <div class="services-process-heading">
+
+        <p class="section-label">04 / THE PROCESS</p>
+
+        <h2>From first conversation to launch.</h2>
+
+      </div>
+
+
+      <div class="process-list">
+
+        <div class="process-item">
+          <span>01</span>
+          <div>
+            <h3>Discovery</h3>
+            <p>
+              We learn about your business, audience,
+              goals, and website requirements.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-item">
+          <span>02</span>
+          <div>
+            <h3>Direction & Design</h3>
+            <p>
+              We establish the visual direction,
+              page structure, and overall website experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-item">
+          <span>03</span>
+          <div>
+            <h3>Development</h3>
+            <p>
+              Your website is built, tested, and
+              optimized for desktop and mobile.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-item">
+          <span>04</span>
+          <div>
+            <h3>Review & Launch</h3>
+            <p>
+              We complete the included revision round
+              and prepare your website for launch.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SCOPE CLARITY -->
+
+    <section class="services-notes section-padding">
+
+      <div class="services-notes-content">
+
+        <p class="section-label">A NOTE ON SCOPE</p>
+
+        <h2>Clear expectations. Considered work.</h2>
+
+        <p>
+          The Essential package is designed for custom
+          informational websites. Advanced booking systems,
+          e-commerce, complex integrations, ongoing
+          maintenance, and extensive copywriting are
+          not included in the base package and may be
+          quoted separately where available.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section class="services-cta section-padding">
+
+      <p class="section-label">YOUR NEXT CHAPTER STARTS HERE</p>
+
+      <h2>
+        Let's give your business<br>
+        a digital home.
+      </h2>
+
+      <a href="index.html#contact" class="primary-button">
+        Start a Conversation
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="footer-top">
+      <a href="index.html" class="logo">NIRNOTE</a>
+      <p>Honoring your craft with a website unique to you.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> NIRNOTE. ALL RIGHTS RESERVED.</p>
+      <a href="mailto:hello.nirnote@gmail.com">
+        HELLO.NIRNOTE@GMAIL.COM
+      </a>
+    </div>
+
+  </footer>
+
+
+  <!-- PRICING CALCULATOR FUNCTIONALITY -->
+
+  <script>
+
+    const basePrice = 770;
+    const firstPagePrice = 225;
+    const additionalPagePrice = 175;
+    const maximumPages = 5;
+
+    let additionalPages = 0;
+
+    const pageCount = document.getElementById("pageCount");
+    const pageCost = document.getElementById("pageCost");
+    const estimatedTotal = document.getElementById("estimatedTotal");
+    const estimateDescription = document.getElementById("estimateDescription");
+
+    const removePage = document.getElementById("removePage");
+    const addPage = document.getElementById("addPage");
+    const inquiryLink = document.getElementById("inquiryLink");
+
+
+    function calculateAdditionalCost() {
+
+      if (additionalPages === 0) {
+        return 0;
+      }
+
+      return firstPagePrice +
+        ((additionalPages - 1) * additionalPagePrice);
+
+    }
+
+
+    function updateCalculator() {
+
+      const additionalCost = calculateAdditionalCost();
+      const total = basePrice + additionalCost;
+
+      pageCount.textContent = additionalPages;
+
+      pageCost.textContent = "$" + additionalCost.toLocaleString("en-US");
+
+      estimatedTotal.textContent = "$" + total.toLocaleString("en-US");
+
+
+      if (additionalPages === 0) {
+
+        estimateDescription.textContent =
+          "Essential one-page website";
+
+      } else {
+
+        estimateDescription.textContent =
+          "Essential website + " + additionalPages +
+          (additionalPages === 1 ? " additional page" : " additional pages");
+
+      }
+
+
+      removePage.disabled = additionalPages === 0;
+      addPage.disabled = additionalPages === maximumPages;
+
+
+      const subject = "NIRNOTE Website Project Inquiry";
+
+      const body =
+        "Hello NIRNOTE,%0D%0A%0D%0A" +
+        "I am interested in a website project.%0D%0A%0D%0A" +
+        "Essential website: $770%0D%0A" +
+        "Additional pages: " + additionalPages + "%0D%0A" +
+        "Additional page cost: $" + additionalCost + "%0D%0A" +
+        "Estimated project total: $" + total + "%0D%0A%0D%0A" +
+        "I would love to discuss my project further.";
+
+      inquiryLink.href =
+        "mailto:hello.nirnote@gmail.com?subject=" +
+        encodeURIComponent(subject) +
+        "&body=" + body;
+
+    }
+
+
+    addPage.addEventListener("click", function() {
+
+      if (additionalPages < maximumPages) {
+        additionalPages++;
+        updateCalculator();
+      }
+
+    });
+
+
+    removePage.addEventListener("click", function() {
+
+      if (additionalPages > 0) {
+        additionalPages--;
+        updateCalculator();
+      }
+
+    });
+
+
+    updateCalculator();
+
+  </script>
+
+</body>
+</html>
+
