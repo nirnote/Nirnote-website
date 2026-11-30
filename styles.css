@@ -780,3 +780,345 @@ h2 em {
     transform: none;
   }
 }
+
+
+/* =========================================
+   NIRNOTE — PORTFOLIO PAGE
+========================================= */
+
+.work-hero {
+  min-height: 68vh;
+  display: flex;
+  align-items: center;
+  padding: 150px 9% 100px;
+  background: var(--paper, #F3EFE6);
+}
+
+.work-hero-content {
+  max-width: 850px;
+}
+
+.work-hero h1 {
+  max-width: 800px;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3.5rem, 8vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  margin: 25px 0;
+}
+
+.work-hero-content > p:last-child {
+  max-width: 470px;
+  color: var(--muted, #6F695D);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.work-introduction {
+  padding-top: 120px;
+  padding-bottom: 100px;
+}
+
+.work-introduction-content {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.work-introduction h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.work-introduction-content > p:last-child {
+  max-width: 540px;
+  margin: 0 auto;
+  color: var(--muted, #6F695D);
+  line-height: 1.9;
+}
+
+/* PROJECT PRESENTATION */
+
+.portfolio-project {
+  padding-top: 90px;
+  padding-bottom: 110px;
+}
+
+.portfolio-project + .portfolio-project {
+  border-top: 1px solid rgba(14, 13, 11, 0.14);
+}
+
+.portfolio-project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 38px;
+}
+
+.portfolio-project-header > div:first-child {
+  max-width: 620px;
+}
+
+.portfolio-project-header h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3.5rem, 7vw, 6rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin: 18px 0;
+}
+
+.portfolio-project-description {
+  max-width: 500px;
+  color: var(--muted, #6F695D);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 9px;
+  max-width: 340px;
+}
+
+.work-tags span {
+  border: 1px solid rgba(14, 13, 11, 0.2);
+  border-radius: 30px;
+  padding: 9px 14px;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  color: var(--muted, #6F695D);
+}
+
+/* BROWSER PREVIEW */
+
+.browser-frame {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(14, 13, 11, 0.2);
+  border-radius: 8px;
+  background: #EAE6DE;
+  box-shadow: 0 25px 70px rgba(14, 13, 11, 0.08);
+}
+
+.browser-toolbar {
+  min-height: 54px;
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  align-items: center;
+  gap: 15px;
+  padding: 0 20px;
+  border-bottom: 1px solid rgba(14, 13, 11, 0.12);
+  background: #EAE6DE;
+}
+
+.browser-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.browser-controls span {
+  width: 9px;
+  height: 9px;
+  display: block;
+  border-radius: 50%;
+  background: #B8B2A8;
+}
+
+.browser-address {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #6F695D;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.65rem;
+}
+
+.browser-lock {
+  font-size: 0.8rem;
+}
+
+.browser-open {
+  justify-self: end;
+  color: #0E0D0B;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.65rem;
+  text-decoration: none;
+  transition: opacity 0.25s ease;
+}
+
+.browser-open:hover {
+  opacity: 0.55;
+}
+
+.browser-screen {
+  width: 100%;
+  height: 680px;
+  background: #F3EFE6;
+  overflow: hidden;
+}
+
+.browser-screen iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #F3EFE6;
+}
+
+.portfolio-project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 22px;
+}
+
+.portfolio-project-footer p {
+  color: var(--muted, #6F695D);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.03em;
+}
+
+.portfolio-project-footer .text-link {
+  white-space: nowrap;
+}
+
+/* PHILOSOPHY AND CTA */
+
+.work-philosophy {
+  background: var(--ink, #0E0D0B);
+  color: var(--paper, #F3EFE6);
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.work-philosophy-content {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.work-philosophy-content h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.8rem, 5.5vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 28px 0;
+}
+
+.work-philosophy-content > p:last-child {
+  max-width: 570px;
+  margin: 0 auto;
+  color: rgba(243, 239, 230, 0.7);
+  line-height: 1.9;
+}
+
+.work-cta {
+  text-align: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.work-cta h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+  font-weight: 400;
+  margin: 25px 0 35px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .work-hero {
+    min-height: 58vh;
+    padding: 130px 7% 80px;
+  }
+
+  .work-introduction {
+    padding-top: 85px;
+    padding-bottom: 75px;
+  }
+
+  .portfolio-project {
+    padding: 70px 7%;
+  }
+
+  .portfolio-project-header {
+    display: block;
+    margin-bottom: 28px;
+  }
+
+  .portfolio-project-header h2 {
+    font-size: 4rem;
+  }
+
+  .work-tags {
+    justify-content: flex-start;
+    margin-top: 25px;
+  }
+
+  .browser-toolbar {
+    grid-template-columns: 55px minmax(0, 1fr) 45px;
+    gap: 8px;
+    padding: 0 10px;
+    min-height: 48px;
+  }
+
+  .browser-controls {
+    gap: 4px;
+  }
+
+  .browser-controls span {
+    width: 7px;
+    height: 7px;
+  }
+
+  .browser-address {
+    font-size: 0.52rem;
+  }
+
+  .browser-open {
+    font-size: 0.58rem;
+  }
+
+  .browser-screen {
+    height: 500px;
+  }
+
+  .portfolio-project-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .work-philosophy,
+  .work-cta {
+    padding: 85px 7%;
+  }
+}
+
+@media (max-width: 420px) {
+  .browser-screen {
+    height: 420px;
+  }
+
+  .browser-address {
+    font-size: 0.45rem;
+  }
+}
