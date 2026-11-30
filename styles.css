@@ -327,20 +327,22 @@ h2 em {
   display: block;
   overflow: hidden;
 }
-
 .project-image {
   height: 600px;
   position: relative;
   overflow: hidden;
-  background: #d5cec1;
+  background: #F3EFE6;
 }
 
 .project-image img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   transition: transform 0.8s ease;
 }
+
 
 .project-preview:hover .project-image img {
   transform: scale(1.035);
