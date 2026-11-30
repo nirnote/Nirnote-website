@@ -1132,10 +1132,12 @@ h2 em {
   }
 }
 
+@media (max-width: 480px) {
   .browser-address {
     font-size: 0.45rem;
   }
 }
+ 
 
 /* =========================================
    NIRNOTE — SERVICES PAGE
