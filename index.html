@@ -296,6 +296,89 @@
   </button>
 
 </section>
+    
+<!-- FULL-SCREEN INQUIRY EXPERIENCE -->
+<div class="inquiry-overlay" id="inquiry-overlay" aria-hidden="true">
+
+  <button
+    type="button"
+    class="inquiry-close"
+    id="close-inquiry"
+    aria-label="Close inquiry form"
+  >
+    ×
+  </button>
+
+  <div class="inquiry-container">
+
+    <span class="eyebrow">NIRNOTE — PROJECT INQUIRY</span>
+
+    <h2>Let's start a<br><em>conversation.</em></h2>
+
+    <p class="inquiry-intro">
+      Tell us a little about your business and what you have in mind.
+    </p>
+
+    <form id="inquiry-form">
+
+      <div class="inquiry-fields">
+
+        <label>
+          Your name *
+          <input type="text" name="name" required maxlength="100" placeholder="Name">
+        </label>
+
+        <label>
+          Email address *
+          <input type="email" name="email" required maxlength="254" placeholder="Email">
+        </label>
+
+        <label>
+          Business name
+          <input type="text" name="business" maxlength="150" placeholder="Business name">
+        </label>
+
+        <label>
+          Interested in
+          <select name="service">
+            <option value="">Select a service</option>
+            <option value="Essential Website">Essential Website</option>
+            <option value="Additional Website Pages">Additional Website Pages</option>
+            <option value="Custom Website Project">Custom Website Project</option>
+            <option value="Other">Something else</option>
+          </select>
+        </label>
+
+        <label class="inquiry-message">
+          Tell us about your project *
+          <textarea name="message" required maxlength="5000" rows="4" placeholder="A little about your business and what you're looking for..."></textarea>
+        </label>
+
+        <label class="inquiry-honeypot" aria-hidden="true">
+          Leave this field empty
+          <input type="text" name="website" tabindex="-1" autocomplete="off">
+        </label>
+
+      </div>
+
+      <button type="submit" class="primary-button" id="inquiry-submit">
+        Send inquiry <span>↗</span>
+      </button>
+
+      <p class="inquiry-status" id="inquiry-status" role="status" aria-live="polite"></p>
+
+    </form>
+
+  </div>
+
+  <div class="inquiry-success" id="inquiry-success" aria-live="polite">
+    <span class="eyebrow">NIRNOTE — INQUIRY RECEIVED</span>
+    <h2>Thank you for<br><em>reaching out.</em></h2>
+    <p>Your inquiry has been received. We'll be in touch shortly.</p>
+  </div>
+
+</div>
+
 
 
   </main>
