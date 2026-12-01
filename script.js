@@ -299,13 +299,15 @@ document.addEventListener("DOMContentLoaded", () => {
   });
    // Open inquiry form when arriving from another page
 if (new URLSearchParams(window.location.search).get("inquiry") === "open") {
+  window.scrollTo(0, 0);
   openInquiry();
 
-  // Remove the query parameter so refreshing won't reopen the form
   window.history.replaceState(
     {},
     document.title,
     window.location.pathname + window.location.hash
   );
 }
+
+
 });
