@@ -176,3 +176,125 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 
 });
 
+
+/* =================================
+   NIRNOTE — INQUIRY INTERACTIONS
+================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const openButton = document.getElementById("open-inquiry");
+  const closeButton = document.getElementById("close-inquiry");
+  const overlay = document.getElementById("inquiry-overlay");
+  const form = document.getElementById("inquiry-form");
+  const successMessage = document.getElementById("inquiry-success");
+  const status = document.getElementById("inquiry-status");
+  const submitButton = document.getElementById("inquiry-submit");
+
+  if (!openButton || !closeButton || !overlay || !form) return;
+
+  const WORKER_URL =
+    "https://nirnote-contact.hello-nirnote.workers.dev";
+
+  let closingTimer;
+  let successTimer;
+
+  function openInquiry() {
+    clearTimeout(closingTimer);
+    clearTimeout(successTimer);
+
+    overlay.classList.remove("is-closing", "is-success");
+    overlay.classList.add("is-open");
+    overlay.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeInquiry() {
+    clearTimeout(successTimer);
+
+    overlay.classList.remove("is-success");
+    overlay.classList.add("is-closing");
+
+    closingTimer = setTimeout(() => {
+      overlay.classList.remove("is-open", "is-closing");
+      overlay.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+
+      form.reset();
+      status.textContent = "";
+      submitButton.disabled = false;
+      submitButton.innerHTML = 'Send inquiry <span>↗</span>';
+    }, 400);
+  }
+
+  function showSuccess() {
+    overlay.classList.add("is-success");
+    status.textContent = "";
+
+    successTimer = setTimeout(() => {
+      closeInquiry();
+    }, 3000);
+  }
+
+  openButton.addEventListener("click", openInquiry);
+  closeButton.addEventListener("click", closeInquiry);
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      overlay.classList.contains("is-open") &&
+      !overlay.classList.contains("is-closing")
+    ) {
+      closeInquiry();
+    }
+  });
+
+  overlay.addEventListener("click", (event) => {
+    if (event.target === overlay) {
+      closeInquiry();
+    }
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    status.textContent = "";
+
+    const formData = Object.fromEntries(
+      new FormData(form).entries()
+    );
+
+    try {
+      const response = await fetch(WORKER_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.error || "Unable to send your inquiry."
+        );
+      }
+
+      showSuccess();
+
+    } catch (error) {
+      console.error("NIRNOTE inquiry error:", error);
+
+      status.textContent =
+        "Something went wrong. Please try again.";
+
+      submitButton.disabled = false;
+      submitButton.innerHTML = 'Send inquiry <span>↗</span>';
+    }
+  });
+});
