@@ -321,45 +321,68 @@
 
     <form id="inquiry-form">
 
-      <div class="inquiry-fields">
 
-        <label>
-          Your name *
-          <input type="text" name="name" required maxlength="100" placeholder="Name">
-        </label>
+<div class="inquiry-fields">
 
-        <label>
-          Email address *
-          <input type="email" name="email" required maxlength="254" placeholder="Email">
-        </label>
+  <label>
+    Your name *
+    <input type="text" name="name" required maxlength="100" placeholder="Your name">
+  </label>
 
-        <label>
-          Business name
-          <input type="text" name="business" maxlength="150" placeholder="Business name">
-        </label>
+  <label>
+    Phone number *
+    <input type="tel" name="phone" required maxlength="30" placeholder="Your phone number">
+  </label>
 
-        <label>
-          Interested in
-          <select name="service">
-            <option value="">Select a service</option>
-            <option value="Essential Website">Essential Website</option>
-            <option value="Additional Website Pages">Additional Website Pages</option>
-            <option value="Custom Website Project">Custom Website Project</option>
-            <option value="Other">Something else</option>
-          </select>
-        </label>
+  <label>
+    Email address *
+    <input type="email" name="email" required maxlength="254" placeholder="Your email address">
+  </label>
 
-        <label class="inquiry-message">
-          Tell us about your project *
-          <textarea name="message" required maxlength="5000" rows="4" placeholder="A little about your business and what you're looking for..."></textarea>
-        </label>
+  <label>
+    Do you currently have a website? *
+    <select name="websiteStatus" required>
+      <option value="">Select an option</option>
+      <option value="Yes, and I love it">Yes, and I love it</option>
+      <option value="No, I don't currently have a website">No, I don't currently have a website</option>
+      <option value="Yes, but I need an updated website">Yes, but I need an updated website</option>
+    </select>
+  </label>
 
-        <label class="inquiry-honeypot" aria-hidden="true">
-          Leave this field empty
-          <input type="text" name="website" tabindex="-1" autocomplete="off">
-        </label>
+  <label>
+    How would you describe your interest in NIRNOTE? *
+    <select name="interest" required>
+      <option value="">Select an option</option>
+      <option value="Very interested — ready to make a change">Very interested — ready to make a change</option>
+      <option value="Interested — I'd like to learn more">Interested — I'd like to learn more</option>
+      <option value="I'm exploring my options">I'm exploring my options</option>
+      <option value="I'm not quite ready to make a change">I'm not quite ready to make a change</option>
+    </select>
+  </label>
 
-      </div>
+  <label>
+    What kind of website support are you looking for?
+    <select name="service">
+      <option value="">Select an option</option>
+      <option value="A new website">A new website</option>
+      <option value="A website redesign">A website redesign</option>
+      <option value="Additional website pages">Additional website pages</option>
+      <option value="Not sure yet">Not sure yet</option>
+    </select>
+  </label>
+
+  <label class="inquiry-message">
+    Tell us about your business and what you envision
+    <textarea name="message" maxlength="5000" rows="4" placeholder="Tell us a little about your business and what you have in mind..."></textarea>
+  </label>
+
+  <label class="inquiry-honeypot" aria-hidden="true">
+    Leave this field empty
+    <input type="text" name="website" tabindex="-1" autocomplete="off">
+  </label>
+
+</div>
+
 
       <button type="submit" class="primary-button" id="inquiry-submit">
         Send inquiry <span>↗</span>
