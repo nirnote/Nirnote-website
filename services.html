@@ -3,12 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Website design, ongoing website care, logo design, and digital service menus for aesthetic and wellness businesses.">
+  <meta name="description" content="Website design, website care, logo design, and digital menus for aesthetic and wellness businesses.">
   <title>Services & Pricing | NIRNOTE</title>
+
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 
   <style>
+    /* COMBINED WEBSITE SERVICES SECTION */
+
+    .website-services-section {
+      padding-top: 90px;
+      padding-bottom: 100px;
+    }
+
     .service-group-heading {
       max-width: 760px;
       margin-bottom: 42px;
@@ -28,22 +36,19 @@
       line-height: 1.85;
     }
 
-    .add-more-section {
-      background: var(--bone);
+    .website-additions {
+      margin-top: 90px;
     }
 
-    .add-more-section .pricing-calculator {
-      margin: 0 0 65px;
+    .website-additions-heading {
+      margin-bottom: 30px;
     }
 
-    .add-on-heading {
-      margin: 0 0 24px;
-    }
-
-    .add-on-heading h3 {
+    .website-additions-heading h3 {
       font-family: var(--serif);
-      font-size: clamp(2rem, 4vw, 3rem);
+      font-size: clamp(2.5rem, 4vw, 3.5rem);
       font-weight: 400;
+      margin-top: 14px;
     }
 
     .add-on-grid {
@@ -99,8 +104,20 @@
       line-height: 1.8;
     }
 
+    .maintenance-note {
+      margin-top: 22px;
+      max-width: 750px;
+      color: var(--muted);
+      font-size: .78rem;
+      line-height: 1.8;
+    }
+
+    /* DIGITAL MENU */
+
     .digital-menu-section {
       background: #EAE6DE;
+      padding-top: 100px;
+      padding-bottom: 100px;
     }
 
     .digital-menu-panel {
@@ -147,6 +164,8 @@
     .digital-menu-cta {
       margin-top: 28px;
     }
+
+    /* PROCESS AND SCOPE */
 
     .process-scope-section {
       padding-top: 90px;
@@ -218,9 +237,13 @@
     }
 
     @media (max-width: 768px) {
-      .add-more-section,
+      .website-services-section,
       .digital-menu-section {
-        padding: 80px 7%;
+        padding: 75px 7%;
+      }
+
+      .website-additions {
+        margin-top: 70px;
       }
 
       .add-on-grid,
@@ -231,10 +254,6 @@
 
       .digital-menu-panel {
         padding: 28px;
-      }
-
-      .add-more-section .pricing-calculator {
-        margin-bottom: 48px;
       }
 
       .process-scope-grid {
@@ -257,8 +276,10 @@
 <body>
 
   <!-- NAVIGATION -->
+
   <header class="site-header">
     <nav class="navbar">
+
       <a href="index.html" class="logo">NIRNOTE</a>
 
       <button
@@ -277,15 +298,21 @@
         <a href="work.html">Selected Work</a>
         <a href="index.html#contact" class="nav-contact">Get in Touch</a>
       </div>
+
     </nav>
   </header>
 
+
   <main>
 
-    <!-- 01 / WEB DESIGN -->
-    <section class="essential-section section-padding" id="pricing">
+    <!-- 01 + 02 / WEBSITE DESIGN AND ADDITIONS -->
+
+    <section class="website-services-section section-padding" id="pricing">
+
+      <!-- 01 / WEB DESIGN -->
 
       <div class="service-group-heading">
+
         <p class="section-label">01 / WEB DESIGN</p>
 
         <h2>A considered digital home for your business.</h2>
@@ -295,11 +322,16 @@
           professionals who want their online presence to
           reflect the quality of their work.
         </p>
+
       </div>
+
+
+      <!-- ESSENTIAL WEBSITE PACKAGE -->
 
       <div class="essential-card">
 
         <div class="essential-card-top">
+
           <div>
             <p class="section-label">THE ESSENTIAL WEBSITE</p>
             <h3>Everything you need to get online.</h3>
@@ -310,11 +342,14 @@
             <strong>$770</strong>
             <span>One-time project price</span>
           </div>
+
         </div>
+
 
         <div class="essential-card-body">
 
           <div class="essential-description">
+
             <p>
               A focused, thoughtfully designed one-page
               website that introduces your business,
@@ -327,9 +362,12 @@
               <strong>3–5 content sections</strong>,
               arranged into one cohesive experience.
             </p>
+
           </div>
 
+
           <div class="included-list">
+
             <h4>What's included</h4>
 
             <ul>
@@ -342,218 +380,253 @@
               <li>One revision round</li>
               <li>Website deployment assistance</li>
             </ul>
+
           </div>
 
         </div>
+
       </div>
-    </section>
 
 
-    <!-- 02 / ADD MORE -->
-    <section class="add-more-section section-padding">
+      <!-- 02 / ADD MORE -->
 
-      <div class="service-group-heading">
-        <p class="section-label">02 / ADD MORE</p>
+      <div class="website-additions">
 
-        <h2>Support for what comes next.</h2>
+        <div class="website-additions-heading">
 
-        <p>
-          Build on your website with additional pages,
-          ongoing care, or a visual identity asset.
-          Choose only the additions that make sense
-          for your business.
+          <p class="section-label">02 / ADD MORE</p>
+
+          <h3>Support for what comes next.</h3>
+
+          <p class="scope-copy">
+            Expand your website or continue improving it
+            with additional pages, ongoing care, and
+            brand assets.
+          </p>
+
+        </div>
+
+
+        <!-- ADDITIONAL PAGE CALCULATOR -->
+
+        <div class="pricing-calculator">
+
+          <div class="calculator-header">
+
+            <div>
+              <p class="section-label">WEBSITE CONFIGURATOR</p>
+              <h3>Expand your website.</h3>
+            </div>
+
+            <span class="calculator-tag">CUSTOMIZE</span>
+
+          </div>
+
+
+          <div class="calculator-line">
+
+            <div class="calculator-item-info">
+              <strong>Essential Website</strong>
+              <span>One-page website · 3–5 sections</span>
+            </div>
+
+            <strong class="calculator-fixed-price">$770</strong>
+
+          </div>
+
+
+          <div class="calculator-line additional-page-line">
+
+            <div class="calculator-item-info">
+              <strong>Additional pages</strong>
+              <span>Individually designed website pages</span>
+            </div>
+
+            <div class="page-counter">
+
+              <button
+                type="button"
+                class="counter-button"
+                id="removePage"
+                aria-label="Remove one additional page"
+                disabled
+              >−</button>
+
+              <output
+                id="pageCount"
+                aria-live="polite"
+                aria-label="Number of additional pages"
+              >0</output>
+
+              <button
+                type="button"
+                class="counter-button"
+                id="addPage"
+                aria-label="Add one additional page"
+              >+</button>
+
+            </div>
+
+          </div>
+
+
+          <div class="calculator-breakdown">
+
+            <div>
+              <span>Additional page investment</span>
+              <strong id="pageCost">$0</strong>
+            </div>
+
+            <div>
+              <span>Essential website</span>
+              <strong>$770</strong>
+            </div>
+
+          </div>
+
+
+          <div class="calculator-total">
+
+            <div>
+              <span>Estimated project total</span>
+              <small id="estimateDescription">
+                Essential one-page website
+              </small>
+            </div>
+
+            <strong id="estimatedTotal">$770</strong>
+
+          </div>
+
+
+          <div class="calculator-note">
+
+            <p>
+              The first additional page is $225.
+              Each subsequent page is $175.
+              You can add up to five additional pages.
+            </p>
+
+            <p>
+              Final pricing may vary depending on page
+              complexity, content requirements, and
+              requested functionality.
+            </p>
+
+          </div>
+
+
+          <a
+            href="mailto:hello.nirnote@gmail.com?subject=Website%20Project%20Inquiry"
+            class="primary-button calculator-inquiry"
+            id="inquiryLink"
+          >
+            Inquire About Your Website
+          </a>
+
+        </div>
+
+
+        <!-- OTHER ADD-ONS -->
+
+        <div class="website-additions-heading">
+          <p class="section-label">ADDITIONAL SERVICES</p>
+          <h3>Thoughtful additions, as needed.</h3>
+        </div>
+
+
+        <div class="add-on-grid">
+
+          <article class="add-on-card">
+
+            <p class="section-label">01 / WEBSITE CARE</p>
+
+            <h4>Essential Care</h4>
+
+            <p>
+              For businesses that need occasional website
+              assistance and routine upkeep after launch.
+            </p>
+
+            <div class="add-on-price">
+              <strong>$59 / month</strong>
+            </div>
+
+            <div class="maintenance-details">
+              Includes up to 1 hour of support each month
+              for minor text or image updates, basic
+              functionality checks, and small website fixes.
+            </div>
+
+          </article>
+
+
+          <article class="add-on-card">
+
+            <p class="section-label">02 / WEBSITE CARE</p>
+
+            <h4>Ongoing Care</h4>
+
+            <p>
+              For businesses that expect to make more
+              regular updates and refinements to their website.
+            </p>
+
+            <div class="add-on-price">
+              <strong>$119 / month</strong>
+            </div>
+
+            <div class="maintenance-details">
+              Includes up to 3 hours of support each month
+              for minor content updates, layout or section
+              adjustments, functionality checks, and
+              website assistance.
+            </div>
+
+          </article>
+
+
+          <article class="add-on-card">
+
+            <p class="section-label">03 / BRAND ASSETS</p>
+
+            <h4>Logo Design & Vectorization</h4>
+
+            <p>
+              Develop a considered logo direction or convert
+              existing artwork into clean, scalable vector
+              files for consistent use across digital and
+              print materials.
+            </p>
+
+            <div class="add-on-price">
+              <strong>Quoted by project</strong>
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <p class="maintenance-note">
+          Maintenance hours reset each month and do not
+          roll over. Work beyond the included monthly time
+          is quoted separately and approved before it begins.
+          Larger redesigns, new pages, and complex
+          functionality are not included in maintenance plans.
         </p>
-      </div>
-
-
-      <!-- WEBSITE PAGE CALCULATOR -->
-      <div class="pricing-calculator">
-
-        <div class="calculator-header">
-          <div>
-            <p class="section-label">WEBSITE CONFIGURATOR</p>
-            <h3>Expand your website.</h3>
-          </div>
-
-          <span class="calculator-tag">CUSTOMIZE</span>
-        </div>
-
-        <div class="calculator-line">
-          <div class="calculator-item-info">
-            <strong>Essential Website</strong>
-            <span>One-page website · 3–5 sections</span>
-          </div>
-
-          <strong class="calculator-fixed-price">$770</strong>
-        </div>
-
-        <div class="calculator-line additional-page-line">
-          <div class="calculator-item-info">
-            <strong>Additional pages</strong>
-            <span>Individually designed website pages</span>
-          </div>
-
-          <div class="page-counter">
-            <button
-              type="button"
-              class="counter-button"
-              id="removePage"
-              aria-label="Remove one additional page"
-              disabled
-            >−</button>
-
-            <output
-              id="pageCount"
-              aria-live="polite"
-              aria-label="Number of additional pages"
-            >0</output>
-
-            <button
-              type="button"
-              class="counter-button"
-              id="addPage"
-              aria-label="Add one additional page"
-            >+</button>
-          </div>
-        </div>
-
-        <div class="calculator-breakdown">
-          <div>
-            <span>Additional page investment</span>
-            <strong id="pageCost">$0</strong>
-          </div>
-
-          <div>
-            <span>Essential website</span>
-            <strong>$770</strong>
-          </div>
-        </div>
-
-        <div class="calculator-total">
-          <div>
-            <span>Estimated project total</span>
-            <small id="estimateDescription">
-              Essential one-page website
-            </small>
-          </div>
-
-          <strong id="estimatedTotal" aria-live="polite">
-            $770
-          </strong>
-        </div>
-
-        <div class="calculator-note">
-          <p>
-            The first additional page is $225.
-            Each subsequent page is $175.
-            You can add up to five additional pages.
-          </p>
-
-          <p>
-            Final pricing may vary depending on page
-            complexity, content requirements, and
-            requested functionality.
-          </p>
-        </div>
-
-        <a
-          href="mailto:hello.nirnote@gmail.com?subject=Website%20Project%20Inquiry"
-          class="primary-button calculator-inquiry"
-          id="inquiryLink"
-        >
-          Inquire About Your Website
-        </a>
 
       </div>
-
-
-      <!-- ADDITIONAL SERVICES -->
-      <div class="add-on-heading">
-        <p class="section-label">ADDITIONAL SERVICES</p>
-        <h3>Thoughtful additions, as needed.</h3>
-      </div>
-
-      <div class="add-on-grid">
-
-        <article class="add-on-card">
-          <p class="section-label">01 / WEBSITE CARE</p>
-
-          <h4>Essential Care</h4>
-
-          <p>
-            For businesses that need occasional website
-            assistance and routine upkeep after launch.
-          </p>
-
-          <div class="add-on-price">
-            <strong>$59 / month</strong>
-          </div>
-
-          <div class="maintenance-details">
-            Includes up to 1 hour of support each month
-            for minor text or image updates, basic
-            functionality checks, and small website fixes.
-          </div>
-        </article>
-
-
-        <article class="add-on-card">
-          <p class="section-label">02 / WEBSITE CARE</p>
-
-          <h4>Ongoing Care</h4>
-
-          <p>
-            For businesses that expect to make more
-            regular updates and refinements to their website.
-          </p>
-
-          <div class="add-on-price">
-            <strong>$119 / month</strong>
-          </div>
-
-          <div class="maintenance-details">
-            Includes up to 3 hours of support each month
-            for minor content updates, layout or section
-            adjustments, functionality checks, and
-            website assistance.
-          </div>
-        </article>
-
-
-        <article class="add-on-card">
-          <p class="section-label">03 / BRAND ASSETS</p>
-
-          <h4>Logo Design & Vectorization</h4>
-
-          <p>
-            Develop a considered logo direction or convert
-            existing artwork into clean, scalable vector
-            files for consistent use across digital and
-            print materials.
-          </p>
-
-          <div class="add-on-price">
-            <strong>Quoted by project</strong>
-          </div>
-        </article>
-
-      </div>
-
-      <p class="scope-copy" style="margin-top:22px">
-        Maintenance hours reset each month and do not roll
-        over. Work beyond the included monthly time is
-        quoted separately and approved before it begins.
-        Larger redesigns, new pages, and complex
-        functionality are not included in maintenance plans.
-      </p>
 
     </section>
 
 
     <!-- 03 / DIGITAL MENU -->
+
     <section class="digital-menu-section section-padding">
 
       <div class="service-group-heading">
+
         <p class="section-label">03 / DIGITAL MENU</p>
 
         <h2>Your services, beautifully organized.</h2>
@@ -563,11 +636,14 @@
           that need a polished place to send clients before
           they are ready for a full website.
         </p>
+
       </div>
+
 
       <div class="digital-menu-panel">
 
         <div>
+
           <p class="section-label">
             A SIMPLE LINK. A CLEARER CLIENT EXPERIENCE.
           </p>
@@ -587,9 +663,12 @@
           >
             Ask About a Digital Menu
           </a>
+
         </div>
 
+
         <div>
+
           <ul class="digital-menu-list">
             <li>Branded, mobile-friendly service menu page</li>
             <li>Service names and descriptions</li>
@@ -604,18 +683,22 @@
             are handled through the external services
             you choose to link.
           </p>
+
         </div>
 
       </div>
+
     </section>
 
 
     <!-- PROCESS + SCOPE -->
+
     <section class="process-scope-section section-padding">
 
       <div class="process-scope-grid">
 
         <div>
+
           <p class="section-label">THE PROCESS</p>
 
           <h2>From first conversation to launch.</h2>
@@ -667,10 +750,12 @@
             </li>
 
           </ol>
+
         </div>
 
 
         <div>
+
           <p class="section-label">A NOTE ON SCOPE</p>
 
           <h2>Clear expectations. Considered work.</h2>
@@ -696,13 +781,16 @@
             listed services, we can discuss whether it is
             a suitable fit.
           </p>
+
         </div>
 
       </div>
+
     </section>
 
 
     <!-- FINAL CTA -->
+
     <section class="services-cta section-padding">
 
       <p class="section-label">
@@ -727,17 +815,16 @@
 
 
   <!-- FOOTER -->
+
   <footer class="site-footer">
 
     <div class="footer-top">
       <a href="index.html" class="logo">NIRNOTE</a>
-
-      <p>
-        Honoring your craft with a website unique to you.
-      </p>
+      <p>Honoring your craft with a website unique to you.</p>
     </div>
 
     <div class="footer-bottom">
+
       <p>
         © <span id="currentYear"></span> NIRNOTE.
         ALL RIGHTS RESERVED.
@@ -746,13 +833,16 @@
       <a href="mailto:hello.nirnote@gmail.com">
         HELLO.NIRNOTE@GMAIL.COM
       </a>
+
     </div>
 
   </footer>
 
 
-  <!-- PRICING CALCULATOR FUNCTIONALITY -->
+  <!-- PRICING CALCULATOR -->
+
   <script>
+
     const basePrice = 770;
     const firstPagePrice = 225;
     const additionalPagePrice = 175;
