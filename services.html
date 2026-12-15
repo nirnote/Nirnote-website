@@ -4,1109 +4,448 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thoughtful website design, Aesthetic Practice OS, and ongoing website care for aesthetic and wellness professionals.">
+  <title>Services | NIRNOTE</title>
 
-  <meta name="description" content="Website design, ongoing website care, logo design, and digital service menus for aesthetic and wellness businesses.">
-
-  <title>Services & Pricing | NIRNOTE</title>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 
   <style>
-    /* MAIN WEBSITE SERVICES SECTION */
-
-    .website-services-section {
-      padding: 110px 7%;
+    .services-page { padding-top: 82px; }
+    .services-intro {
+      padding: 88px var(--page-padding) 58px;
+      max-width: 1440px; margin: 0 auto;
     }
-
-    .website-services-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: clamp(30px, 5vw, 75px);
-      max-width: 1350px;
-      margin: 0 auto;
-      align-items: start;
+    .services-intro h1 {
+      font-size: clamp(3.2rem, 7vw, 6.8rem);
+      max-width: 900px; margin: 18px 0 22px;
     }
-
-    .website-service-column {
-      min-width: 0;
+    .services-intro > p:last-child {
+      max-width: 560px; color: var(--muted);
+      font-size: .92rem; line-height: 1.9;
     }
-
-    .service-group-heading {
-      margin-bottom: 35px;
+    .service-section {
+      padding: 58px var(--page-padding) 92px;
+      max-width: 1440px; margin: 0 auto;
     }
-
-    .service-group-heading h2 {
-      font-family: var(--serif);
-      font-size: clamp(2.7rem, 5vw, 4.5rem);
-      line-height: 1.05;
-      font-weight: 400;
-      margin: 18px 0;
-    }
-
-    .service-group-heading > p:last-child {
-      max-width: 560px;
-      color: var(--muted);
-      line-height: 1.85;
-      font-size: .9rem;
-    }
-
-    /* SERVICE CARDS */
-
-    .website-service-card {
-      padding: 28px;
-      border: 1px solid rgba(14,13,11,.14);
-      background: var(--paper);
-    }
-
-    .website-service-card + .website-service-card {
-      margin-top: 18px;
-    }
-
-    .website-service-card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 18px;
-      margin-bottom: 20px;
-    }
-
-    .website-service-card h3 {
-      font-family: var(--serif);
-      font-size: 1.7rem;
-      line-height: 1.15;
-      font-weight: 400;
-      margin: 10px 0;
-    }
-
-    .website-service-card > p {
-      color: var(--muted);
-      font-size: .86rem;
-      line-height: 1.85;
-    }
-
-    .website-service-price {
-      text-align: right;
-      white-space: nowrap;
-    }
-
-    .website-service-price strong {
-      display: block;
-      font-family: var(--serif);
-      font-size: 1.8rem;
-      font-weight: 400;
-    }
-
-    .website-service-price span {
-      display: block;
-      color: var(--muted);
-      font-size: .7rem;
-      margin-top: 4px;
-    }
-
-    /* EXPANDABLE DETAILS */
-
-    .service-details {
-      margin-top: 20px;
-      padding-top: 16px;
+    .service-section + .service-section {
       border-top: 1px solid rgba(14,13,11,.14);
     }
-
-    .service-details summary {
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      font-size: .73rem;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-      color: var(--ink);
+    .service-heading {
+      display: grid; grid-template-columns: .65fr 1.35fr;
+      gap: 35px; align-items: start; margin-bottom: 34px;
     }
-
-    .service-details summary::-webkit-details-marker {
-      display: none;
+    .service-heading h2 {
+      font-size: clamp(2.7rem, 5.5vw, 5rem);
+      line-height: .98; max-width: 800px;
     }
-
-    .service-details summary::after {
-      content: "+";
-      font-size: 1.35rem;
-      font-weight: 300;
-      line-height: 1;
-    }
-
-    .service-details[open] summary::after {
-      content: "−";
-    }
-
-    .service-details ul {
-      padding-left: 19px;
-      margin: 18px 0 5px;
-      color: var(--muted);
-      font-size: .82rem;
-      line-height: 2;
-    }
-
-    .service-details p {
-      margin-top: 14px;
-      color: var(--muted);
-      font-size: .8rem;
-      line-height: 1.8;
-    }
-
-    /* ADD MORE COLUMN */
-
-    .add-more-column {
-      background: var(--bone);
-      padding: 30px;
-    }
-
-    .add-more-column .service-group-heading {
-      margin-bottom: 30px;
-    }
-
-    .add-more-column .service-group-heading h2 {
-      font-size: clamp(2.5rem, 4vw, 3.7rem);
-    }
-
-    .add-more-column .pricing-calculator {
-      width: 100%;
-      margin: 0 0 28px;
-    }
-
-    .add-on-heading {
-      margin: 35px 0 18px;
-    }
-
-    .add-on-heading h3 {
-      font-family: var(--serif);
-      font-size: 2rem;
-      font-weight: 400;
-      margin-top: 8px;
-    }
-
-    .add-on-card {
-      background: var(--paper);
-      border: 1px solid rgba(14,13,11,.14);
-      padding: 23px;
-      margin-top: 14px;
-    }
-
-    .add-on-card h4 {
-      font-family: var(--serif);
-      font-size: 1.7rem;
-      font-weight: 400;
-      margin: 13px 0 8px;
-    }
-
-    .add-on-card > p:not(.section-label) {
-      color: var(--muted);
-      font-size: .82rem;
-      line-height: 1.8;
-    }
-
-    .add-on-price {
-      margin-top: 18px;
-      font-size: .85rem;
-    }
-
-    .add-on-price strong {
-      font-weight: 500;
-    }
-
-    .maintenance-note {
-      margin-top: 20px;
-      color: var(--muted);
-      font-size: .76rem;
-      line-height: 1.8;
-    }
-
-    /* DIGITAL MENU */
-
-    .digital-menu-section {
+    .service-heading .section-label { padding-top: 10px; }
+    .service-card {
       background: #EAE6DE;
-    }
-
-    .digital-menu-content {
-      max-width: 1350px;
-      margin: 0 auto;
-    }
-
-    .digital-menu-panel {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 60px;
-      align-items: start;
-      padding: 45px;
-      background: var(--paper);
       border: 1px solid rgba(14,13,11,.13);
+      padding: clamp(24px, 4vw, 48px);
     }
-
-    .digital-menu-panel h3 {
-      font-family: var(--serif);
-      font-size: clamp(2.4rem, 4.5vw, 4rem);
-      font-weight: 400;
-      line-height: 1.05;
-      margin: 12px 0 20px;
+    .essential-top {
+      display: flex; justify-content: space-between;
+      align-items: flex-start; gap: 28px;
+      padding-bottom: 28px; border-bottom: 1px solid rgba(14,13,11,.15);
     }
-
-    .digital-menu-panel p {
-      color: var(--muted);
-      line-height: 1.85;
-      font-size: .88rem;
+    .essential-top h3, .maintenance-card h3 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.08;
+      margin-top: 10px;
     }
-
-    .digital-menu-list {
-      list-style: none;
+    .price-block { text-align: right; white-space: nowrap; }
+    .price-block span { display: block; color: var(--muted); font-size: .72rem; }
+    .price-block strong {
+      display: block; font-family: var(--serif);
+      font-size: clamp(2.3rem, 4vw, 3.3rem); font-weight: 400; line-height: 1.1;
     }
-
-    .digital-menu-list li {
-      padding: 13px 0;
-      border-bottom: 1px solid rgba(14,13,11,.13);
-      color: var(--muted);
-      font-size: .84rem;
-      line-height: 1.6;
+    .essential-details {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 42px; padding: 30px 0;
     }
-
-    .digital-menu-list li::before {
-      content: "—";
-      color: var(--ink);
-      margin-right: 12px;
+    .essential-details p, .os-copy p {
+      color: var(--muted); font-size: .88rem; line-height: 1.9;
     }
-
-    .digital-menu-cta {
-      margin-top: 28px;
+    .included h4 {
+      font-size: .72rem; letter-spacing: .1em;
+      text-transform: uppercase; font-weight: 500; margin-bottom: 12px;
     }
-
-    /* PROCESS AND SCOPE */
-
-    .process-scope-section {
-      padding-top: 100px;
-      padding-bottom: 100px;
+    .included ul {
+      list-style: none; display: grid;
+      grid-template-columns: 1fr 1fr; gap: 8px 18px;
     }
-
-    .process-scope-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 75px;
-      max-width: 1250px;
-      margin: 0 auto;
+    .included li {
+      color: var(--muted); font-size: .8rem; line-height: 1.6;
     }
-
-    .process-scope-grid h2 {
-      font-family: var(--serif);
-      font-size: clamp(2.5rem, 4vw, 4rem);
-      font-weight: 400;
-      line-height: 1.05;
-      margin: 18px 0 28px;
-    }
-
-    .process-compact {
-      list-style: none;
-    }
-
-    .process-compact li {
-      display: grid;
-      grid-template-columns: 34px 1fr;
-      gap: 14px;
-      padding: 17px 0;
+    .included li::before { content: "—"; color: var(--ink); margin-right: 9px; }
+    .page-configurator {
       border-top: 1px solid rgba(14,13,11,.15);
+      padding-top: 24px; display: grid;
+      grid-template-columns: 1fr auto; gap: 22px; align-items: center;
+    }
+    .configurator-copy .section-label { margin-bottom: 5px; }
+    .configurator-copy p:last-child { color: var(--muted); font-size: .78rem; }
+    .configurator-controls { display: flex; align-items: center; gap: 13px; }
+    .counter-button {
+      width: 35px; height: 35px; border: 1px solid rgba(14,13,11,.35);
+      background: transparent; color: var(--ink); cursor: pointer; font-size: 1.2rem;
+    }
+    .counter-button:disabled { opacity: .3; cursor: not-allowed; }
+    .page-count { min-width: 20px; text-align: center; font-size: .9rem; }
+    .estimate-row {
+      grid-column: 1 / -1; display: flex; justify-content: space-between;
+      align-items: end; gap: 20px; padding-top: 18px;
+      border-top: 1px solid rgba(14,13,11,.12);
+    }
+    .estimate-row span, .estimate-row small { display: block; color: var(--muted); font-size: .72rem; }
+    .estimate-row strong {
+      font-family: var(--serif); font-size: 2rem; font-weight: 400;
+    }
+    .estimate-note { grid-column: 1 / -1; color: var(--muted); font-size: .72rem; line-height: 1.7; }
+    .calculator-inquiry { grid-column: 1 / -1; justify-self: start; margin-top: 2px; }
+
+    .os-layout {
+      display: grid; grid-template-columns: .85fr 1.15fr;
+      gap: clamp(30px, 6vw, 85px); align-items: center;
+    }
+    .os-copy h3 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: clamp(2rem, 3.5vw, 3.3rem); line-height: 1.05;
+      margin: 15px 0 20px;
+    }
+    .os-copy p + p { margin-top: 14px; }
+    .os-features {
+      display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px;
+    }
+    .os-features span {
+      border: 1px solid rgba(14,13,11,.2); padding: 7px 11px;
+      font-size: .68rem; color: var(--muted);
+    }
+    .video-preview {
+      position: relative; aspect-ratio: 16 / 9;
+      background: #DCD6CB; border: 1px solid rgba(14,13,11,.15);
+      overflow: hidden;
+    }
+    .video-preview video {
+      display: block; width: 100%; height: 100%;
+      object-fit: contain; background: #DCD6CB;
     }
 
-    .process-compact li > span {
-      font-family: var(--mono);
-      font-size: .68rem;
-      color: var(--muted);
+    .maintenance-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
     }
-
-    .process-compact strong {
-      display: block;
-      font-size: .85rem;
-      font-weight: 500;
-      margin-bottom: 5px;
+    .maintenance-card {
+      background: #EAE6DE; border: 1px solid rgba(14,13,11,.13);
+      padding: clamp(24px, 3.5vw, 38px);
     }
-
-    .process-compact p,
-    .scope-copy {
-      color: var(--muted);
-      font-size: .82rem;
-      line-height: 1.85;
+    .maintenance-card-top {
+      display: flex; justify-content: space-between; gap: 20px;
+      align-items: start; margin-bottom: 20px;
     }
-
-    .scope-copy + .scope-copy {
-      margin-top: 14px;
+    .maintenance-card .price-block { text-align: right; }
+    .maintenance-card > p {
+      color: var(--muted); font-size: .84rem; line-height: 1.8;
     }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 900px) {
-      .website-services-grid {
-        grid-template-columns: 1fr;
-        gap: 45px;
-      }
-
-      .digital-menu-panel {
-        gap: 35px;
-      }
-
-      .process-scope-grid {
-        gap: 40px;
-      }
+    .maintenance-card ul {
+      list-style: none; margin-top: 24px; padding-top: 18px;
+      border-top: 1px solid rgba(14,13,11,.14);
     }
-
-    @media (max-width: 768px) {
-      .website-services-section {
-        padding: 80px 7%;
-      }
-
-      .add-more-column {
-        padding: 25px;
-      }
-
-      .digital-menu-panel,
-      .process-scope-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .digital-menu-panel {
-        padding: 28px;
-      }
-
-      .process-scope-grid {
-        gap: 55px;
-      }
+    .maintenance-card li {
+      color: var(--muted); font-size: .8rem; padding: 6px 0;
     }
-
-    @media (max-width: 480px) {
-      .website-service-card {
-        padding: 21px;
-      }
-
-      .add-more-column {
-        padding: 18px;
-      }
-
-      .website-service-card-top {
-        flex-direction: column;
-      }
-
-      .website-service-price {
-        text-align: left;
-      }
+    .maintenance-card li::before { content: "—"; color: var(--ink); margin-right: 9px; }
+    .maintenance-footnote {
+      margin-top: 18px; color: var(--muted);
+      font-size: .73rem; line-height: 1.8; max-width: 850px;
+    }
+    .services-cta {
+      text-align: center; padding: 90px var(--page-padding) 110px;
+      border-top: 1px solid rgba(14,13,11,.14);
+    }
+    .services-cta h2 {
+      font-size: clamp(2.8rem, 6vw, 5.5rem);
+      margin: 18px auto 28px;
+    }
+    @media (max-width: 760px) {
+      .services-intro { padding-top: 65px; }
+      .service-section { padding-top: 48px; padding-bottom: 65px; }
+      .service-heading { grid-template-columns: 1fr; gap: 15px; }
+      .essential-details, .os-layout, .maintenance-grid { grid-template-columns: 1fr; }
+      .included ul { grid-template-columns: 1fr; }
+      .os-layout { gap: 28px; }
+    }
+    @media (max-width: 520px) {
+      .essential-top, .maintenance-card-top { flex-direction: column; }
+      .price-block, .maintenance-card .price-block { text-align: left; }
+      .page-configurator { grid-template-columns: 1fr; }
+      .estimate-row { align-items: center; }
+      .service-card { padding: 22px; }
     }
   </style>
 </head>
 
 <body>
-
-  <!-- NAVIGATION -->
-
   <header class="site-header">
     <nav class="navbar">
-
       <a href="index.html" class="logo">NIRNOTE</a>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        <span></span>
-        <span></span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
       </button>
-
       <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="services.html" class="active">Services</a>
         <a href="work.html">Selected Work</a>
         <a href="index.html#contact" class="nav-contact">Get in Touch</a>
       </div>
-
     </nav>
   </header>
 
-
-  <main>
-
-    <!-- 01 + 02 / WEBSITE SERVICES -->
-
-    <section class="website-services-section" id="pricing">
-
-      <div class="website-services-grid">
-
-        <!-- 01 / WEB DESIGN -->
-
-        <div class="website-service-column">
-
-          <div class="service-group-heading">
-
-            <p class="section-label">01 / WEB DESIGN</p>
-
-            <h2>A considered digital home for your business.</h2>
-
-            <p>
-              Custom website design for aesthetic and wellness
-              professionals who want their online presence to
-              reflect the quality of their work.
-            </p>
-
-          </div>
-
-
-          <div class="website-service-card">
-
-            <div class="website-service-card-top">
-
-              <div>
-                <p class="section-label">THE ESSENTIAL WEBSITE</p>
-                <h3>Everything you need to get online.</h3>
-              </div>
-
-              <div class="website-service-price">
-                <span>Starting at</span>
-                <strong>$770</strong>
-                <span>One-time project price</span>
-              </div>
-
-            </div>
-
-            <p>
-              A focused, thoughtfully designed one-page website
-              that introduces your business, communicates your
-              services, and gives prospective clients a clear
-              way to connect.
-            </p>
-
-            <p style="margin-top:15px;">
-              Your website can include <strong>3–5 content sections</strong>,
-              arranged into one cohesive experience.
-            </p>
-
-            <details class="service-details">
-
-              <summary>What's included</summary>
-
-              <ul>
-                <li>Custom website design</li>
-                <li>One-page website with 3–5 sections</li>
-                <li>Responsive desktop and mobile layout</li>
-                <li>Navigation and section links</li>
-                <li>Contact and inquiry integration</li>
-                <li>Basic on-page SEO setup</li>
-                <li>One revision round</li>
-                <li>Website deployment assistance</li>
-              </ul>
-
-            </details>
-
-          </div>
-
-        </div>
-
-
-        <!-- 02 / ADD MORE -->
-
-        <div class="website-service-column add-more-column">
-
-          <div class="service-group-heading">
-
-            <p class="section-label">02 / ADD MORE</p>
-
-            <h2>Room for what comes next.</h2>
-
-            <p>
-              Expand your website or add ongoing support
-              and visual identity services as your business grows.
-              Choose only the additions that make sense for you.
-            </p>
-
-          </div>
-
-
-          <!-- ADDITIONAL PAGE CALCULATOR -->
-
-          <div class="pricing-calculator">
-
-            <div class="calculator-header">
-
-              <div>
-                <p class="section-label">WEBSITE CONFIGURATOR</p>
-                <h3>Expand your website.</h3>
-              </div>
-
-              <span class="calculator-tag">CUSTOMIZE</span>
-
-            </div>
-
-
-            <div class="calculator-line">
-
-              <div class="calculator-item-info">
-                <strong>Essential Website</strong>
-                <span>One-page website · 3–5 sections</span>
-              </div>
-
-              <strong class="calculator-fixed-price">$770</strong>
-
-            </div>
-
-
-            <div class="calculator-line additional-page-line">
-
-              <div class="calculator-item-info">
-                <strong>Additional pages</strong>
-                <span>Individually designed website pages</span>
-              </div>
-
-              <div class="page-counter">
-
-                <button
-                  type="button"
-                  class="counter-button"
-                  id="removePage"
-                  aria-label="Remove one additional page"
-                  disabled
-                >
-                  −
-                </button>
-
-                <output
-                  id="pageCount"
-                  aria-live="polite"
-                  aria-label="Number of additional pages"
-                >0</output>
-
-                <button
-                  type="button"
-                  class="counter-button"
-                  id="addPage"
-                  aria-label="Add one additional page"
-                >
-                  +
-                </button>
-
-              </div>
-
-            </div>
-
-
-            <div class="calculator-breakdown">
-
-              <div>
-                <span>Additional page investment</span>
-                <strong id="pageCost">$0</strong>
-              </div>
-
-              <div>
-                <span>Essential website</span>
-                <strong>$770</strong>
-              </div>
-
-            </div>
-
-
-            <div class="calculator-total">
-
-              <div>
-                <span>Estimated project total</span>
-                <small id="estimateDescription">
-                  Essential one-page website
-                </small>
-              </div>
-
-              <strong id="estimatedTotal" aria-live="polite">
-                $770
-              </strong>
-
-            </div>
-
-
-            <div class="calculator-note">
-
-              <p>
-                The first additional page is $225.
-                Each subsequent page is $175.
-                You can add up to five additional pages.
-              </p>
-
-              <p>
-                Final pricing may vary depending on page complexity,
-                content requirements, and requested functionality.
-              </p>
-
-            </div>
-
-
-            <a
-              href="mailto:hello.nirnote@gmail.com?subject=Website%20Project%20Inquiry"
-              class="primary-button calculator-inquiry"
-              id="inquiryLink"
-            >
-              Inquire About Your Website
-            </a>
-
-          </div>
-
-
-          <!-- ADDITIONAL SERVICES -->
-
-          <div class="add-on-heading">
-
-            <p class="section-label">ADDITIONAL SERVICES</p>
-
-            <h3>Thoughtful additions.</h3>
-
-          </div>
-
-
-          <!-- ESSENTIAL CARE -->
-
-          <article class="add-on-card">
-
-            <p class="section-label">01 / WEBSITE CARE</p>
-
-            <div class="website-service-card-top">
-
-              <div>
-                <h4>Essential Care</h4>
-                <p>For occasional website assistance and routine upkeep.</p>
-              </div>
-
-              <div class="website-service-price">
-                <strong>$59</strong>
-                <span>Per month</span>
-              </div>
-
-            </div>
-
-            <details class="service-details">
-
-              <summary>What's included</summary>
-
-              <ul>
-                <li>Up to 1 hour of support per month</li>
-                <li>Minor text and image updates</li>
-                <li>Small website adjustments</li>
-                <li>Basic website maintenance</li>
-              </ul>
-
-            </details>
-
-          </article>
-
-
-          <!-- ONGOING CARE -->
-
-          <article class="add-on-card">
-
-            <p class="section-label">02 / WEBSITE CARE</p>
-
-            <div class="website-service-card-top">
-
-              <div>
-                <h4>Ongoing Care</h4>
-                <p>For businesses that need more regular website support.</p>
-              </div>
-
-              <div class="website-service-price">
-                <strong>$119</strong>
-                <span>Per month</span>
-              </div>
-
-            </div>
-
-            <details class="service-details">
-
-              <summary>What's included</summary>
-
-              <ul>
-                <li>Up to 3 hours of support per month</li>
-                <li>Content and image updates</li>
-                <li>Additional website adjustments</li>
-                <li>Basic functionality checks</li>
-                <li>Ongoing website assistance</li>
-              </ul>
-
-            </details>
-
-          </article>
-
-
-          <!-- LOGO DESIGN -->
-
-          <article class="add-on-card">
-
-            <p class="section-label">03 / BRAND ASSETS</p>
-
-            <div class="website-service-card-top">
-
-              <div>
-                <h4>Logo Design & Vectorization</h4>
-                <p>
-                  Develop a new logo direction or prepare existing
-                  artwork for clean, scalable use.
-                </p>
-              </div>
-
-              <div class="website-service-price">
-                <strong>Custom</strong>
-                <span>Project-quoted</span>
-              </div>
-
-            </div>
-
-            <details class="service-details">
-
-              <summary>What's included</summary>
-
-              <ul>
-                <li>Custom logo design or refinement</li>
-                <li>Vector logo preparation</li>
-                <li>Scalable logo files</li>
-                <li>Web-ready logo exports</li>
-              </ul>
-
-            </details>
-
-          </article>
-
-
-          <p class="maintenance-note">
-            Monthly support hours reset each month and do not roll over.
-            Additional work outside the included hours is quoted separately
-            and approved before work begins. Larger redesigns, new pages,
-            and complex functionality are not included in maintenance plans.
-          </p>
-
-        </div>
-
-      </div>
-
+  <main class="services-page">
+    <section class="services-intro">
+      <p class="eyebrow">NIRNOTE — SERVICES</p>
+      <h1>Considered digital tools<br>for your <em>next chapter.</em></h1>
+      <p>From your first impression online to the systems behind your practice, each offering is designed with intention.</p>
     </section>
 
+    <section class="service-section" id="essential-website">
+      <div class="service-heading">
+        <p class="section-label">01 / ESSENTIAL WEBSITE</p>
+        <h2>A digital home for your business.</h2>
+      </div>
 
-    <!-- 03 / DIGITAL MENU -->
-
-    <section class="digital-menu-section section-padding">
-
-      <div class="digital-menu-content">
-
-        <div class="service-group-heading">
-
-          <p class="section-label">03 / DIGITAL MENU</p>
-
-          <h2>Your services, beautifully organized.</h2>
-
-          <p>
-            A standalone, branded service menu for businesses
-            that need a polished place to send clients before
-            they are ready for a full website.
-          </p>
-
+      <div class="service-card">
+        <div class="essential-top">
+          <div>
+            <p class="section-label">THE FOUNDATION</p>
+            <h3>Everything you need to get online.</h3>
+          </div>
+          <div class="price-block">
+            <span>Starting at</span>
+            <strong>$770</strong>
+            <span>One-time project price</span>
+          </div>
         </div>
 
-
-        <div class="digital-menu-panel">
-
+        <div class="essential-details">
           <div>
-
-            <p class="section-label">
-              A SIMPLE LINK. A CLEARER CLIENT EXPERIENCE.
-            </p>
-
-            <h3>A home for your offerings.</h3>
-
-            <p>
-              Present your treatments and services in a clean,
-              mobile-friendly format. Share one link through
-              Instagram, Linktree, or your existing booking channels.
-            </p>
-
-            <a
-              class="primary-button digital-menu-cta"
-              href="mailto:hello.nirnote@gmail.com?subject=NIRNOTE%20%E2%80%94%20Digital%20Menu%20Inquiry"
-            >
-              Ask About a Digital Menu
-            </a>
-
+            <p>A focused, custom-designed one-page website that introduces your business, communicates your services, and gives prospective clients a clear way to connect.</p>
+            <p style="margin-top:14px;">Your website can include <strong>3–5 content sections</strong>, arranged into one cohesive experience. Add individually designed pages as your business grows.</p>
           </div>
-
-
-          <div>
-
-            <ul class="digital-menu-list">
-              <li>Branded, mobile-friendly service menu page</li>
-              <li>Service names and descriptions</li>
-              <li>Pricing and treatment durations</li>
-              <li>Optional imagery and service categories</li>
-              <li>Booking links and external payment or deposit links</li>
-              <li>One shareable URL for your social profiles</li>
+          <div class="included">
+            <h4>What's included</h4>
+            <ul>
+              <li>Custom website design</li>
+              <li>Responsive desktop and mobile layout</li>
+              <li>One-page website with 3–5 sections</li>
+              <li>Navigation and section links</li>
+              <li>Contact and inquiry integration</li>
+              <li>Basic on-page SEO setup</li>
+              <li>One revision round</li>
+              <li>Website deployment assistance</li>
             </ul>
-
-            <p style="margin-top:18px;font-size:.75rem;">
-              Booking, payment, and deposit transactions are handled
-              through the external services you choose to link.
-            </p>
-
           </div>
-
         </div>
 
+        <div class="page-configurator">
+          <div class="configurator-copy">
+            <p class="section-label">CUSTOMIZE YOUR WEBSITE</p>
+            <strong>Add additional pages</strong>
+            <p>First page $225 · Each additional page $175 · Up to 5 pages</p>
+          </div>
+          <div class="configurator-controls" aria-label="Additional page quantity">
+            <button type="button" class="counter-button" id="removePage" aria-label="Remove a page" disabled>−</button>
+            <output class="page-count" id="pageCount" aria-live="polite">0</output>
+            <button type="button" class="counter-button" id="addPage" aria-label="Add a page">+</button>
+          </div>
+          <div class="estimate-row">
+            <div>
+              <span>Estimated project total</span>
+              <small id="estimateDescription">Essential one-page website</small>
+            </div>
+            <strong id="estimatedTotal" aria-live="polite">$770</strong>
+          </div>
+          <p class="estimate-note">Additional page investment: <strong id="pageCost">$0</strong>. Final pricing may vary depending on page complexity, content requirements, and requested functionality.</p>
+          <a href="mailto:hello.nirnote@gmail.com?subject=Website%20Project%20Inquiry" class="primary-button calculator-inquiry" id="inquiryLink">Inquire about your website <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-section" id="practice-os">
+      <div class="service-heading">
+        <p class="section-label">02 / AESTHETIC PRACTICE OS</p>
+        <h2>A more connected way to run your practice.</h2>
       </div>
 
+      <div class="os-layout">
+        <div class="os-copy">
+          <p class="section-label">THE PRACTICE WORKSPACE</p>
+          <h3>Your day-to-day, thoughtfully organized.</h3>
+          <p>Aesthetic Practice OS is a connected workspace designed to bring the moving parts of your business into one clear place.</p>
+          <p>Keep track of client relationships, appointments, services, inventory, tasks, team operations, and marketing without having to piece together disconnected templates.</p>
+          <div class="os-features">
+            <span>Clients & leads</span>
+            <span>Appointments</span>
+            <span>Services</span>
+            <span>Inventory</span>
+            <span>Tasks & team</span>
+            <span>Marketing</span>
+          </div>
+        </div>
+
+        <div class="video-preview" id="practiceOsVideo">
+          <video controls playsinline preload="metadata" poster="assets/practice-os-poster.jpg" aria-label="Aesthetic Practice OS product walkthrough">
+            <source src="assets/aesthetic-practice-os-demo.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+        </div>
+      </div>
     </section>
 
-
-    <!-- PROCESS AND SCOPE -->
-
-    <section class="process-scope-section section-padding">
-
-      <div class="process-scope-grid">
-
-        <div>
-
-          <p class="section-label">THE PROCESS</p>
-
-          <h2>From first conversation to launch.</h2>
-
-          <ol class="process-compact">
-
-            <li>
-              <span>01</span>
-              <div>
-                <strong>Discovery</strong>
-                <p>
-                  We learn about your business, audience,
-                  goals, and project requirements.
-                </p>
-              </div>
-            </li>
-
-            <li>
-              <span>02</span>
-              <div>
-                <strong>Direction & Design</strong>
-                <p>
-                  We establish the visual direction,
-                  structure, and overall experience.
-                </p>
-              </div>
-            </li>
-
-            <li>
-              <span>03</span>
-              <div>
-                <strong>Development</strong>
-                <p>
-                  Your website or digital menu is built
-                  and reviewed across desktop and mobile.
-                </p>
-              </div>
-            </li>
-
-            <li>
-              <span>04</span>
-              <div>
-                <strong>Review & Launch</strong>
-                <p>
-                  We complete the included revision round
-                  and prepare the project for launch.
-                </p>
-              </div>
-            </li>
-
-          </ol>
-
-        </div>
-
-
-        <div>
-
-          <p class="section-label">A NOTE ON SCOPE</p>
-
-          <h2>Clear expectations. Considered work.</h2>
-
-          <p class="scope-copy">
-            The Essential Website is designed for custom
-            informational websites. Advanced booking systems,
-            e-commerce, complex integrations, and extensive
-            copywriting are not included in the base package
-            and may be quoted separately where available.
-          </p>
-
-          <p class="scope-copy">
-            Maintenance plans cover the monthly support time
-            and tasks described above. Unused hours do not
-            roll over. Any additional work is discussed and
-            approved before it begins.
-          </p>
-
-          <p class="scope-copy">
-            Every project begins with a conversation about
-            what you need. If a request falls outside the
-            listed services, we can discuss whether it is
-            a suitable fit.
-          </p>
-
-        </div>
-
+    <section class="service-section" id="maintenance">
+      <div class="service-heading">
+        <p class="section-label">03 / MAINTENANCE</p>
+        <h2>Thoughtful support, beyond launch.</h2>
       </div>
 
+      <div class="maintenance-grid">
+        <article class="maintenance-card">
+          <div class="maintenance-card-top">
+            <div>
+              <p class="section-label">ESSENTIAL CARE</p>
+              <h3>For the occasional update.</h3>
+            </div>
+            <div class="price-block">
+              <strong>$59</strong>
+              <span>Per month</span>
+            </div>
+          </div>
+          <p>For businesses that need a little help keeping their website current and cared for.</p>
+          <ul>
+            <li>Up to 1 support hour per month</li>
+            <li>Minor text and image updates</li>
+            <li>Small website adjustments</li>
+            <li>Basic website maintenance</li>
+          </ul>
+        </article>
+
+        <article class="maintenance-card">
+          <div class="maintenance-card-top">
+            <div>
+              <p class="section-label">ONGOING CARE</p>
+              <h3>For more regular support.</h3>
+            </div>
+            <div class="price-block">
+              <strong>$119</strong>
+              <span>Per month</span>
+            </div>
+          </div>
+          <p>For businesses that want a more consistent hand with website updates and upkeep.</p>
+          <ul>
+            <li>Up to 3 support hours per month</li>
+            <li>Content and image updates</li>
+            <li>Additional website adjustments</li>
+            <li>Basic functionality checks</li>
+            <li>Ongoing website assistance</li>
+          </ul>
+        </article>
+      </div>
+      <p class="maintenance-footnote">Monthly support hours reset each month and do not roll over. Additional work outside the included hours is quoted separately and approved before work begins. New pages, larger redesigns, and complex functionality are not included in maintenance plans.</p>
     </section>
 
-
-    <!-- FINAL CTA -->
-
-    <section class="services-cta section-padding">
-
-      <p class="section-label">YOUR NEXT CHAPTER STARTS HERE</p>
-
-      <h2>
-        Let's give your business<br>
-        a digital home.
-      </h2>
-
-      <a
-        href="mailto:hello.nirnote@gmail.com?subject=NIRNOTE%20%E2%80%94%20Project%20Inquiry"
-        class="primary-button"
-      >
-        Start a Conversation
-      </a>
-
+    <section class="services-cta">
+      <p class="section-label">HAVE SOMETHING IN MIND?</p>
+      <h2>Let's make room<br>for what's <em>next.</em></h2>
+      <a href="mailto:hello.nirnote@gmail.com?subject=NIRNOTE%20%E2%80%94%20Project%20Inquiry" class="primary-button">Start a conversation <span>↗</span></a>
     </section>
-
   </main>
 
-
-  <!-- FOOTER -->
-
   <footer class="site-footer">
-
     <div class="footer-top">
       <a href="index.html" class="logo">NIRNOTE</a>
       <p>Honoring your craft with a website unique to you.</p>
     </div>
-
     <div class="footer-bottom">
       <p>© <span id="currentYear"></span> NIRNOTE. ALL RIGHTS RESERVED.</p>
-
-      <a href="mailto:hello.nirnote@gmail.com">
-        HELLO.NIRNOTE@GMAIL.COM
-      </a>
+      <a href="mailto:hello.nirnote@gmail.com">HELLO.NIRNOTE@GMAIL.COM</a>
     </div>
-
   </footer>
 
-
-  <!-- WEBSITE PAGE CALCULATOR -->
-
   <script>
-
     const basePrice = 770;
     const firstPagePrice = 225;
     const additionalPagePrice = 175;
     const maximumPages = 5;
-
     let additionalPages = 0;
 
     const pageCount = document.getElementById("pageCount");
     const pageCost = document.getElementById("pageCost");
     const estimatedTotal = document.getElementById("estimatedTotal");
     const estimateDescription = document.getElementById("estimateDescription");
-
     const removePage = document.getElementById("removePage");
     const addPage = document.getElementById("addPage");
     const inquiryLink = document.getElementById("inquiryLink");
 
-
     function calculateAdditionalCost() {
-
-      if (additionalPages === 0) {
-        return 0;
-      }
-
-      return firstPagePrice +
-        ((additionalPages - 1) * additionalPagePrice);
-
+      if (additionalPages === 0) return 0;
+      return firstPagePrice + ((additionalPages - 1) * additionalPagePrice);
     }
 
-
     function updateCalculator() {
-
       const additionalCost = calculateAdditionalCost();
       const total = basePrice + additionalCost;
 
       pageCount.textContent = additionalPages;
-
-      pageCost.textContent =
-        "$" + additionalCost.toLocaleString("en-US");
-
-      estimatedTotal.textContent =
-        "$" + total.toLocaleString("en-US");
-
-
-      if (additionalPages === 0) {
-
-        estimateDescription.textContent =
-          "Essential one-page website";
-
-      } else {
-
-        estimateDescription.textContent =
-          "Essential website + " + additionalPages +
+      pageCost.textContent = "$" + additionalCost.toLocaleString("en-US");
+      estimatedTotal.textContent = "$" + total.toLocaleString("en-US");
+      estimateDescription.textContent = additionalPages === 0
+        ? "Essential one-page website"
+        : "Essential website + " + additionalPages +
           (additionalPages === 1 ? " additional page" : " additional pages");
-
-      }
-
 
       removePage.disabled = additionalPages === 0;
       addPage.disabled = additionalPages === maximumPages;
 
-
       const subject = "NIRNOTE Website Project Inquiry";
+      const body = [
+        "Hello NIRNOTE,",
+        "",
+        "I am interested in a website project.",
+        "",
+        "Essential website: $770",
+        "Additional pages: " + additionalPages,
+        "Additional page investment: $" + additionalCost,
+        "Estimated project total: $" + total,
+        "",
+        "I would love to discuss my project further."
+      ].join("\n");
 
-      const body =
-        "Hello NIRNOTE,%0D%0A%0D%0A" +
-        "I am interested in a website project.%0D%0A%0D%0A" +
-        "Essential website: $770%0D%0A" +
-        "Additional pages: " + additionalPages + "%0D%0A" +
-        "Additional page cost: $" + additionalCost + "%0D%0A" +
-        "Estimated project total: $" + total + "%0D%0A%0D%0A" +
-        "I would love to discuss my project further.";
-
-      inquiryLink.href =
-        "mailto:hello.nirnote@gmail.com?subject=" +
-        encodeURIComponent(subject) +
-        "&body=" + body;
-
+      inquiryLink.href = "mailto:hello.nirnote@gmail.com?subject=" +
+        encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     }
 
-
-    addPage.addEventListener("click", function() {
-
+    addPage.addEventListener("click", () => {
       if (additionalPages < maximumPages) {
         additionalPages++;
         updateCalculator();
       }
-
     });
 
-
-    removePage.addEventListener("click", function() {
-
+    removePage.addEventListener("click", () => {
       if (additionalPages > 0) {
         additionalPages--;
         updateCalculator();
       }
-
     });
-
 
     updateCalculator();
 
+    const year = document.getElementById("currentYear");
+    if (year) year.textContent = new Date().getFullYear();
   </script>
-
 </body>
 </html>
